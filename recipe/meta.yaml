@@ -1,6 +1,6 @@
 {% set name = "neomodel" %}
-{% set version = "7.0.0" %}
-{% set sha256 = "13154656283860f0a06d4b17c724540eb4bc294ba5ae711a373b763f772ad048" %}
+{% set version = "7.1.0" %}
+{% set sha256 = "55b5a7cd232a0c6bfcc41f293adadcc67c475f682f70f21186085a1b677b1b81" %}
 
 package:
   name: {{ name|lower }}
